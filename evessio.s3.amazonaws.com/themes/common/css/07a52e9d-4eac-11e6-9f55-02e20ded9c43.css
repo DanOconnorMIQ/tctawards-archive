@@ -1,0 +1,222 @@
+label.required:after {
+  content: " *";
+  color: #9e0000;
+  left: -5px;
+}
+
+div.form-group label.error{
+    color: #9e0000;
+}
+
+/* floating 'to top' link */
+#top-link-block {
+    z-index: 3400;
+    cursor: pointer;
+    opacity: 0.7;
+    color: #333333;
+}
+#top-link-block.affix-top {
+    position: absolute;
+    bottom: -82px;
+    left: 10px;
+}
+#top-link-block.affix {
+    position: fixed;
+    bottom: 18px;
+    right: 10px;
+}
+
+/* styles for awards judging 
+    - styles for showing icon overlay to open lightbox
+    - media not provided where missing
+*/
+.ev-awards-entry .no-upload {
+  position: relative;
+  display: inline-block;
+  background-color: #EEEEEE;
+  border: solid 1px #DDDDDD;
+  margin: 10px;
+}
+.ev-awards-entry .no-upload .message {
+  font-size: 17px;
+  color: #CCCCCC;
+  padding: 17px 24px;
+  text-align: center;
+}
+.ev-awards-entry .entry-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+.ev-awards-entry .entry-image-container .entry-image {
+  width: 100%;
+  height: auto;
+}
+.ev-awards-entry .entry-image-container .overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.ev-awards-entry .entry-image-container:hover .overlay {
+  opacity: 1;
+}
+.ev-awards-entry .entry-image-container .icon {
+  font-size: 60px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  
+  text-align: center;
+  background: white;
+  padding: 10px;
+  opacity: 0.7;
+}
+/* Judges scoring panel docking */
+.ev-awards-entry .scoring-criteria-panel .criteria-panel-ctrl {
+  background-color: #222222;
+  color: #FFFFFF;
+  line-height: 56px;
+  font-size: 1.1em;
+  font-weight: bold;
+  padding: 0 12px;
+}
+.ev-awards-entry .scoring-criteria-panel .criteria-panel-ctrl a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+.ev-awards-entry .scoring-criteria-panel .scoring-buttons.top {
+  display: none;
+}
+.ev-awards-entry .scoring-criteria-panel .scoring-criteria .stars-scoring {
+  white-space: nowrap;
+}
+.ev-awards-entry .save-button {
+  background-color: #EEEEEE;
+  padding: 6px;
+}
+.ev-awards-entry .judge-result .judging-days {
+  margin-bottom: 0;
+}
+.ev-awards-entry .tot-title {
+  text-align: right;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 35px;
+}
+@media only screen and (min-width: 900px) {
+  .ev-awards-entry.pinned .scoring-criteria-panel {
+    position: absolute;
+    top: 0;
+    right: 1px;
+    width: 40%;
+    height: calc(100vh - 126px);
+    overflow-y: scroll;
+    margin-right: 10px;
+  }
+  .ev-awards-entry.pinned .modal-header,
+  .ev-awards-entry.pinned .modal-body {
+    width: 100%;
+  }
+  .ev-awards-entry.pinned .modal-body .nomination-data {
+    width: 100%;
+    height: calc(100vh - 126px);
+    overflow-y: scroll;
+  }
+  .ev-awards-entry.pinned .modal-body .nomination-data {
+    width: 100%;
+    height: calc(100vh - 126px);
+    overflow-y: scroll;
+  }
+  .ev-awards-entry.pinned .modal-body .nomination-data > .panel.panel-default,
+  .ev-awards-entry.pinned .modal-body .nomination-data .nomination-questions {
+    width: calc(60% - 20px);
+  }
+  .ev-awards-entry.pinned .scoring-criteria-panel .scoring-buttons.top {
+    display: table-row;
+  }
+  .ev-awards-entry.pinned .scoring-criteria-panel .save-button {
+    text-align: right;
+  }
+  .ev-awards-entry.pinned .scoring-criteria-panel .critreria-panel-data {
+    margin-right: 12px;
+  }
+  .ev-awards-entry.pinned .modal-open .modal {
+    overflow: hidden;
+  }
+  .ev-awards-entry.pinned .modal-body {
+    height: calc(100vh - 126px);
+    overflow-y: scroll;
+    padding-right: 0;
+  }
+}
+@media only screen and (max-width: 900px) {
+  .ev-awards-entry .scoring-criteria-panel .criteria-panel-ctrl .pin-ctrl {
+    visibility: hidden;
+  }
+}
+
+/* mobile collapse */
+table.table.table-bordered.criteria-scores-table th {
+  display: none;
+}
+table.table.table-bordered.criteria-scores-table tr {
+  display: block;
+  box-sizing: border-box;
+}
+table.table.table-bordered.criteria-scores-table td {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  border-top: 0;
+  padding: 8px;
+  white-space: normal;
+}
+table.table.table-bordered.criteria-scores-table td:first-child {
+  padding: 12px;
+}
+table.table.table-bordered.criteria-scores-table td:last-child {
+  padding: 12px;
+}
+table.table.table-bordered.criteria-scores-table td:before {
+  content: attr(data-th);
+  font-weight: bold;
+  width: 6.5em;
+  display: inline-block;
+}
+table.nomination-questions .question-row {
+  white-space: normal;
+}
+@media (min-width: 480px) {
+  table.table.table-bordered.criteria-scores-table td:before {
+    display: none;
+  }
+}
+@media (min-width: 480px) {
+  table.table.table-bordered.criteria-scores-table th,
+  table.table.table-bordered.criteria-scores-table td {
+    display: table-cell;
+  }
+  table.table.table-bordered.criteria-scores-table tr {
+  display: table-row;
+}
+  table.table.table-bordered.criteria-scores-table th:first-child,
+  table.table.table-bordered.criteria-scores-table td:first-child {
+    padding: 12px;
+  }
+  table.table.table-bordered.criteria-scores-table th:last-child,
+  table.table.table-bordered.criteria-scores-table td:last-child {
+    padding-right: 12px;
+  }
+}
