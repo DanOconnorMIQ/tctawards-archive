@@ -188,18 +188,18 @@
 
 @font-face {
     font-family: 'evessio_custom';
-    src: url('/evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.eot');
-    src: url('/evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.eot#iefix') format('embedded-opentype'),
-    url("/evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.woff") format("woff"),
-    url("/evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.ttf") format("truetype"),
-    url('/evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.svg#evessio_custom') format('svg');
+    src: url('../../../../evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.eot');
+    src: url('../../../../evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.eot#iefix') format('embedded-opentype'),
+    url("../../../../evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.woff") format("woff"),
+    url("../../../../evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.ttf") format("truetype"),
+    url('../../../../evessio.s3.eu-west-1.amazonaws.com/admin/font/evessio_custom.svg#evessio_custom') format('svg');
     font-weight: normal;
     font-style: normal;
 }
 @media screen and (-webkit-min-device-pixel-ratio:0) {
     @font-face {
         font-family: 'evessio_custom';
-        src: url('/evessio.s3.eu-west-1.amazonaws.com/admin/fonts/evessio-icons.svg#evessio-icons') format('svg');
+        src: url('../../../../evessio.s3.eu-west-1.amazonaws.com/admin/fonts/evessio-icons.svg#evessio-icons') format('svg');
     }
 }
 

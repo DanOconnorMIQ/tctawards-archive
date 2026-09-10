@@ -11484,8 +11484,8 @@ div:not(.col-md-12) > .ev-statistics .ev-statistics-item {
   height: 15px;
   display: inline-block;
   background-color: #333333;
-  mask-image: url('/evessio.s3.eu-west-1.amazonaws.com/themes/common/ico/regular/tiktok-brands.svg');
-  -webkit-mask-image: url('/evessio.s3.eu-west-1.amazonaws.com/themes/common/ico/regular/tiktok-brands.svg');
+  mask-image: url('../../../../../../evessio.s3.eu-west-1.amazonaws.com/themes/common/ico/regular/tiktok-brands.svg');
+  -webkit-mask-image: url('../../../../../../evessio.s3.eu-west-1.amazonaws.com/themes/common/ico/regular/tiktok-brands.svg');
   mask-repeat: no-repeat;
   -webkit-mask-repeat: no-repeat;
   mask-position: center;
